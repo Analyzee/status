@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.37%",
     "time": 194,
-    "timeDay": 88,
-    "timeWeek": 123,
-    "timeMonth": 170,
-    "timeYear": 179,
+    "timeDay": 82,
+    "timeWeek": 128,
+    "timeMonth": 156,
+    "timeYear": 178,
     "dailyMinutesDown": {
       "2026-02-11": 955,
       "2026-02-10": 1440,
@@ -27,18 +27,19 @@
     "icon": "https://raw.githubusercontent.com/Analyzee/status/master/assets/favicon.ico",
     "slug": "api",
     "status": "down",
-    "uptime": "73.90%",
+    "uptime": "73.86%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 179,
-    "timeDay": 77,
-    "timeWeek": 109,
-    "timeMonth": 124,
+    "timeDay": 46,
+    "timeWeek": 105,
+    "timeMonth": 114,
     "timeYear": 164,
     "dailyMinutesDown": {
-      "2026-12-11": 872,
+      "2026-12-12": 862,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -401,8 +402,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   },
   {
@@ -417,9 +417,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 232,
-    "timeDay": 61,
-    "timeWeek": 167,
-    "timeMonth": 257,
+    "timeDay": 65,
+    "timeWeek": 158,
+    "timeMonth": 254,
     "timeYear": 248,
     "dailyMinutesDown": {}
   }
